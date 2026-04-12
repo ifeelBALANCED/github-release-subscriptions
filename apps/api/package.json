@@ -1,0 +1,29 @@
+{
+  "name": "@releases/api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun --watch src/main.ts",
+    "build": "bun build src/main.ts --outdir dist --target bun",
+    "start": "bun src/main.ts",
+    "db:migrate": "bun run src/infra/db/cli-migrate.ts"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.4.4",
+    "@elysiajs/cors": "1.4.1",
+    "@elysiajs/openapi": "1.4.14",
+    "arkregex": "0.0.5",
+    "arktype": "^2.2.0",
+    "drizzle-orm": "0.45.2",
+    "elysia": "1.4.28",
+    "ioredis": "5.10.1",
+    "nodemailer": "8.0.5",
+    "pino": "10.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "25.6.0",
+    "@types/nodemailer": "8.0.0",
+    "bun-types": "1.3.12",
+    "drizzle-kit": "0.31.10"
+  }
+}

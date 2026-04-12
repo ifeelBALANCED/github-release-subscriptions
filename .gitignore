@@ -1,0 +1,76 @@
+# dependencies
+node_modules/
+
+# Bun (optional local install/cache artifacts)
+.bun/
+
+# build outputs
+dist/
+apps/api/dist/
+apps/web/dist/
+
+# bundlers / dev caches
+.turbo/
+**/.vite/
+
+# tests & quality
+coverage/
+*.lcov
+.vitest/
+
+# TypeScript incremental
+*.tsbuildinfo
+
+# tool caches
+.eslintcache
+
+# environment (track *only* *.example templates)
+.env
+.env.local
+.env.*
+!.env.example
+!**/.env.example
+
+# local Docker overrides
+docker-compose.override.yml
+
+# PGlite on-disk data (when DATABASE_URL is a filesystem path)
+.pglite/
+pglite-data/
+
+# e2e / browser runners (if added later)
+test-results/
+playwright-report/
+blob-report/
+.playwright/
+
+# system / OS
+.DS_Store
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+*~
+*.swp
+*.swo
+
+# editors / IDEs
+.idea/
+.vscode/
+
+# logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+bun-debug.log*
+
+# local agent / editor settings (machine-specific)
+.claude/settings.local.json
+
+# lefthook local overrides
+lefthook-local.yml
+.claude
+.playwright-mcp
+.gstack/

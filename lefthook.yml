@@ -1,0 +1,14 @@
+pre-commit:
+  parallel: true
+  commands:
+    lint:
+      run: bunx vp lint
+    typecheck:
+      run: bun run typecheck
+    format-check:
+      run: bunx vp fmt --check
+
+pre-push:
+  commands:
+    verify:
+      run: bun run ci:verify

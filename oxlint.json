@@ -1,0 +1,9 @@
+{
+  "$schema": "https://raw.githubusercontent.com/oxc-project/oxc/main/crates/oxc_linter/schemas/oxlint.schema.json",
+  "plugins": ["typescript", "import", "unicorn"],
+  "rules": {
+    "no-unused-vars": "error",
+    "no-explicit-any": "error"
+  },
+  "ignorePatterns": ["dist", "node_modules", ".turbo", "coverage"]
+}

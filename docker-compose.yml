@@ -1,0 +1,49 @@
+services:
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+
+  mailpit:
+    image: axllent/mailpit:latest
+    ports:
+      - "8025:8025"
+      - "1025:1025"
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "3000:3000"
+    volumes:
+      - pglite_data:/data/pglite
+    environment:
+      NODE_ENV: development
+      PORT: "3000"
+      DATABASE_URL: /data/pglite
+      REDIS_URL: redis://redis:6379
+      SMTP_HOST: mailpit
+      SMTP_PORT: "1025"
+      SMTP_FROM: releases@example.com
+      SCAN_INTERVAL_MS: "60000"
+      SCAN_CONCURRENCY: "4"
+      GITHUB_CACHE_TTL_SECONDS: "600"
+      LOG_LEVEL: info
+    depends_on:
+      redis:
+        condition: service_started
+      mailpit:
+        condition: service_started
+
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile.web
+    ports:
+      - "5173:80"
+    depends_on:
+      - api
+
+volumes:
+  pglite_data:
