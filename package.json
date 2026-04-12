@@ -27,7 +27,7 @@
   },
   "devDependencies": {
     "@types/node": "25.6.0",
-    "@typescript/native-preview": "7.0.0-dev.20260411.1",
+    "@typescript/native-preview": "7.0.0-dev.20260412.1",
     "@voidzero-dev/vite-plus-core": "0.1.16",
     "@voidzero-dev/vite-plus-test": "0.1.16",
     "lefthook": "^2.1.5",
