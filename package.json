@@ -26,15 +26,15 @@
     "prepare": "(git rev-parse --git-dir >/dev/null 2>&1 && lefthook install) || true"
   },
   "devDependencies": {
-    "@types/node": "25.6.0",
-    "@typescript/native-preview": "7.0.0-dev.20260411.1",
-    "@voidzero-dev/vite-plus-core": "0.1.16",
-    "@voidzero-dev/vite-plus-test": "0.1.16",
+    "@types/node": "25.9.0",
+    "@typescript/native-preview": "7.0.0-dev.20260518.1",
+    "@voidzero-dev/vite-plus-core": "0.1.21",
+    "@voidzero-dev/vite-plus-test": "0.1.21",
     "lefthook": "^2.1.5",
-    "oxlint": "1.59.0",
-    "taze": "19.11.0",
-    "typescript": "6.0.2",
-    "vite-plus": "0.1.16"
+    "oxlint": "1.65.0",
+    "taze": "19.12.0",
+    "typescript": "6.0.3",
+    "vite-plus": "0.1.21"
   },
   "overrides": {
     "oxfmt": "0.43.0",
