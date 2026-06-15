@@ -34,7 +34,7 @@
     "oxlint": "1.59.0",
     "taze": "19.11.0",
     "typescript": "6.0.2",
-    "vite-plus": "0.1.16"
+    "vite-plus": "0.1.24"
   },
   "overrides": {
     "oxfmt": "0.43.0",
